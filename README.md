@@ -8,15 +8,16 @@ Hey
 - 
 - to. âme sœur ou toi même peut visiter l'appartement comme visiteur ou. touriste mais la rencontre peut être sur le point d'être explosive, à tout moment le bon moment peut se transformer en mauvais moment etc 
 - demande toi si tu ressembles tellement à ton âme sœur ( mentalement) que vous pouvez vous rentrer la tête dedans et la situation peut mal tourner
+- quand tu rencontres ton ame soeur a laeroport decide de quel projet tu veux faire avec ou quel sport
+- choisis une adresse dappartement ou rencontrer ton ame soeur a larrivee du voyage avec des tensions explosives entre elle/lui et toi
 
 
-en mode artisans tu fais des music video/ code html /php
+- choisis un trajet en bateau - choisis le profil de reseau sociaux pour toi et ton ame soeur
 
-clean bandit est quand tu fais des videos pop à diffuser , tu tiens un compte de reseaux sociaux avec des images en lien avec les video de musique, comme un(e) idole
 
-from dusk till dawn Symfony : I have been hearing symphonies à rhapsody for you and me, tout ce qu'on sait des gens est qu'ils ont entendu des symphonies. leur projet from dusk till dawn : chercher à se rendre utile pour la communauté : how to follo people carrier path after graduation ? how to feed homeless ? how to fulfill dreams I dying children ? during the whole night or the whole day
 
-- awful mode the contrary of hack 4 good
+
+
 
 
 - imagine un voyage amazone dans un lieu ou le nom raconte ton origine (même pour de faux)
