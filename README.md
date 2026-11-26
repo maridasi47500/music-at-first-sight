@@ -14,7 +14,7 @@ Hey
 - choisis une seconde personne avec qui faire lz projet-//sport avant de le faire avec ton ame soeur
 - choisis un trajet en bateau - choisis le profil de reseau sociaux pour toi et ton ame soeur
 
-
+- choisis un defaut ou trait de caractere que tu veux echangher avec ton ame soeur dans le futur, ex tu petez un cable pour 1 rien , ce dera lui elle, ou il/elle doesn't try to find out/ discover , ce sera plus toi etc.
 
 
 
