@@ -11,7 +11,7 @@ Hey
 - quand tu rencontres ton ame soeur a laeroport decide de quel projet tu veux faire avec ou quel sport
 - choisis une adresse dappartement ou rencontrer ton ame soeur a larrivee du voyage avec des tensions explosives entre elle/lui et toi
 
-
+- choisis une seconde personne avec qui faire lz projet-//sport avant de le faire avec ton ame soeur
 - choisis un trajet en bateau - choisis le profil de reseau sociaux pour toi et ton ame soeur
 
 
